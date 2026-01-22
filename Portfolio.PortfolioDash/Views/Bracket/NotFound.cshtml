@@ -1,0 +1,23 @@
+﻿﻿
+<div class="notfoundpanel">
+    <h1>404!</h1>
+    <h3>The page you are looking for has not been found!</h3>
+    <h4>The page you are looking for might have been removed, had its name changed, or unavailable. <br />Maybe you could try a search:</h4>
+    <form action="/search-results ">
+        <input type="text" class="form-control" placeholder="Search for page" /> <button class="btn btn-success">Search</button>
+    </form>
+</div><!-- notfoundpanel -->
+
+<script>
+    jQuery(document).ready(function(){
+        "use strict";
+
+        // Do not use the code below
+        // For demo purposes only
+        var c = jQuery.cookie('change-skin');
+        if (c && c == 'katniss') {
+            jQuery('.btn-success').addClass('btn-primary').removeClass('btn-success');
+        }
+
+    });
+</script>
